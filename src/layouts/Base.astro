@@ -51,6 +51,25 @@ const og = new URL(`${base}images/og.jpg`, Astro.site);
         operatingSystem: 'Web, Android',
         author: { '@type': 'Organization', name: 'Kurage Studios', url: 'https://kuragestudios.github.io/' },
         publisher: { '@type': 'Organization', name: 'Kurage Studios', url: 'https://kuragestudios.github.io/' },
+        sameAs: [
+          'https://kuragestudios.itch.io/just-maths',
+          'https://play.google.com/store/apps/details?id=com.studiokurage.maths',
+          'https://kuragestudios.github.io/press-kit/just-maths/',
+        ],
+        screenshot: [
+          new URL(`${base}images/carousel-solve.jpg`, Astro.site).toString(),
+          new URL(`${base}images/carousel-puzzle.jpg`, Astro.site).toString(),
+          new URL(`${base}images/carousel-keep.jpg`, Astro.site).toString(),
+          new URL(`${base}images/carousel-improve.jpg`, Astro.site).toString(),
+        ],
+        trailer: {
+          '@type': 'VideoObject',
+          name: 'Just Maths — Official Trailer',
+          description,
+          thumbnailUrl: 'https://img.youtube.com/vi/bdP2aQgNir0/hqdefault.jpg',
+          embedUrl: 'https://www.youtube.com/embed/bdP2aQgNir0',
+          contentUrl: 'https://www.youtube.com/watch?v=bdP2aQgNir0',
+        },
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
       })} />
     )}

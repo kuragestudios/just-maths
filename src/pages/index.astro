@@ -188,6 +188,35 @@ const features = [
       </div>
     </div>
   </section>
+
+  <section id="faq" class="faq">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details open>
+          <summary>Can I play Just Maths free online without downloading?</summary>
+          <p>Yes — click Play Free to launch Just Maths directly in your desktop or mobile browser with no download or account required.</p>
+        </details>
+        <details>
+          <summary>How do you play Just Maths?</summary>
+          <p>Draw one unbroken line from the start tile through numbers and math operators (+, −, ×, ÷) to reach the exit tile with your running total matching the target number exactly.</p>
+        </details>
+        <details>
+          <summary>Is there a daily math puzzle?</summary>
+          <p>Yes — Just Maths includes a Daily Grid challenge alongside more than 100 handcrafted brain-training puzzles, also available on Android (Google Play) and desktop (itch.io).</p>
+        </details>
+      </div>
+    </div>
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'Can I play Just Maths free online without downloading?', acceptedAnswer: { '@type': 'Answer', text: 'Yes — click Play Free to launch Just Maths directly in your desktop or mobile browser with no download or account required.' } },
+        { '@type': 'Question', name: 'How do you play Just Maths?', acceptedAnswer: { '@type': 'Answer', text: 'Draw one unbroken line from the start tile through numbers and math operators (+, −, ×, ÷) to reach the exit tile with your running total matching the target number exactly.' } },
+        { '@type': 'Question', name: 'Is there a daily math puzzle?', acceptedAnswer: { '@type': 'Answer', text: 'Yes — Just Maths includes a Daily Grid challenge alongside more than 100 handcrafted brain-training puzzles, also available on Android (Google Play) and desktop (itch.io).' } },
+      ],
+    })} />
+  </section>
 </Base>
 
 <style>
@@ -244,4 +273,8 @@ const features = [
   .download .price { color: var(--cyan); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.8rem; }
   .download .highlight { border-color: rgba(255, 79, 216, 0.5); box-shadow: 0 0 40px rgba(255, 79, 216, 0.12); }
   .download .highlight .price { color: var(--pink); }
+  .faq-list { display: grid; gap: 0.75rem; }
+  .faq-list details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1.1rem; }
+  .faq-list summary { cursor: pointer; font-weight: 600; color: var(--text); }
+  .faq-list p { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.95rem; }
 </style>
